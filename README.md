@@ -1,17 +1,17 @@
 # Keepsake
 
-A single-page creative portfolio for **Navya Gupta (@naviive)** — fashion, beauty, music and a little bit of Delhi.
+A single-page birthday keepsake for **Nusfat Binty (@nusfat_zaman_binty)** — moments, moods and memories from Dhaka.
 
 The site is a handcrafted, fully static experience with editorial typography, a scrapbook aesthetic, and motion-driven sections.
 
 ## Sections
 
 - **Cover** — layered hero with animated headline.
-- **Hi, I'm Navya** — bio and pinned snapshots.
-- **My Toolkit** — product tins with handwritten notes.
-- **Brand work & campaigns** — client logos and campaigns.
-- **From my camera roll** — reel gallery.
-- **Let's create** — closing call to action.
+- **Hi, I'm Binty** — bio and pinned snapshots.
+- **My little world** — favourite things and notes on film, music and paper.
+- **A little mystery & madness** — moments, moods and memories.
+- **From my camera roll** — photo and Reel gallery.
+- **A little keepsake** — closing birthday note.
 
 ## Tech
 
@@ -37,14 +37,14 @@ motion.css      Animation and motion styles
 motion.js       Scroll/entrance animation logic
 *.jpg / *.png   Hero, reel and product imagery
 photos/         Camera-roll album images
-marks/          Brand logos
+marks/          Favourite-thing badge tiles
 *.ttf           Self-hosted fonts
 ```
 
 ## Usage
 
-This is a personal portfolio. Please do not reuse the photography or brand marks without permission.
+This is a personal, private keepsake made as a birthday gift. The photography comes from Nusfat's public Instagram profile and the site is not intended for public redistribution.
 
 ## Credits
 
-Design and content: Navya Gupta. Built as a static keepsake of her world.
+Photos and profile: Nusfat Binty. Site: built as a static keepsake of her world.
