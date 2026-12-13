@@ -41,6 +41,10 @@ marks/          Brand logos
 *.ttf           Self-hosted fonts
 ```
 
+## Usage
+
+This is a personal portfolio. Please do not reuse the photography or brand marks without permission.
+
 ## Credits
 
 Design and content: Navya Gupta. Built as a static keepsake of her world.
